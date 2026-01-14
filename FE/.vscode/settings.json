@@ -1,0 +1,33 @@
+{
+  "editor.codeActionsOnSave": {
+    "source.fixAll": "explicit",
+    "source.organizeImports": "explicit",
+    "source.sortMembers": "explicit"
+  },
+  // Terminal config
+  "terminal.integrated.defaultProfile.windows": "PowerShell",
+  "terminal.integrated.profiles.windows": {
+    "PowerShell": {
+      "source": "PowerShell",
+      "args": ["-NoLogo", "-ExecutionPolicy", "Bypass"]
+    }
+  },
+  
+  // TypeScript config
+  "typescript.preferences.includePackageJsonAutoImports": "on",
+  "typescript.suggest.autoImports": true,
+  "typescript.updateImportsOnFileMove.enabled": "always",
+  "typescript.suggest.includeCompletionsForImportStatements": true,
+  "typescript.suggest.includeCompletionsForModuleExports": true,
+  "typescript.suggest.paths": true,
+  "typescript.validate.enable": true,
+  
+  // React Native & Expo config
+  "react-native-tools.projectRoot": ".",
+  "expo.packages.enabled": true,
+  
+  // Path IntelliSense
+  "path-intellisense.mappings": {
+    "@": "${workspaceFolder}/src"
+  }
+}
